@@ -1,70 +1,64 @@
-# Getting Started with Create React App
+# 🛒 Full Stack Marketplace App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A complete full-stack Marketplace application built using modern web and mobile technologies.
 
-## Available Scripts
+This project includes:
 
-In the project directory, you can run:
+- 🌐 Web Application (React.js)
+- ⚙️ Backend API (Node.js + Express)
+- 🗄 Database (MongoDB Atlas)
+- 📱 Mobile App (React Native + Expo)
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+# 🚀 Live Demo
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Frontend (Web): marketplace12-42y68d7rl-fahadkamal2309s-projects.vercel.app 
+Backend API: https://marketplace-backend-pcfo.onrender.com
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+# 🧰 Tech Stack
 
-### `npm run build`
+## 🔹 Backend
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- JWT Authentication
+- Bcrypt
+- CORS
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🔹 Frontend (Web)
+- React.js
+- Axios
+- React Router
+- Context API
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🔹 Mobile App
+- React Native (Expo)
+- Axios
+- AsyncStorage
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+# ✨ Features
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 👤 Authentication
+- User Registration
+- User Login
+- JWT Token Authentication
+- Protected Routes
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🛍 Product Management
+- Add Product
+- Update Product
+- Delete Product
+- View All Products
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📱 Cross Platform
+- Web App
+- Mobile App
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
