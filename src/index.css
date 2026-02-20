@@ -1,0 +1,245 @@
+/* ===== GLOBAL ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding: 18px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #3a7afe;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #3a7afe;
+}
+
+.nav-links button {
+  margin-left: 20px;
+  padding: 7px 14px;
+  border: none;
+  background: #ff4d4f;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-links button:hover {
+  background: #e60000;
+}
+
+/* ===== PAGE CONTAINER ===== */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* ===== SEARCH BAR ===== */
+.search-bar {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+/* ===== PRODUCT GRID ===== */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* ===== PRODUCT CARD ===== */
+.product-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-title {
+  font-size: 16px;
+  margin: 15px 0 8px;
+  font-weight: 600;
+}
+
+.product-price {
+  color: #3a7afe;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.view-btn {
+  padding: 6px 12px;
+  background: #3a7afe;
+  color: white;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background: #2a5fd1;
+}
+.update-btn{
+  padding: 6px 12px;
+  background: rgb(116, 190, 4);
+  color: white;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: 0.3s;
+  
+}
+.update-btn:hover{
+  background-color: greenyellow;
+}
+.delete-btn{
+  padding: 6px 12px;
+  background-color: #e60000;
+  color: white;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+.delete-btn:hover{
+  background-color: #f91f1f;
+}
+
+.heart-btn {
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.heart-btn:hover {
+  transform: scale(1.2);
+}
+
+/* ===== PAGINATION ===== */
+.pagination {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #3a7afe;
+  color: white;
+  transition: 0.3s;
+}
+
+.pagination button:hover {
+  background: #2a5fd1;
+}
+
+/* ===== FORM STYLE ===== */
+.auth-box {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #3a7afe;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-box button:hover {
+  background: #2a5fd1;
+}
+
+/* ===== PRODUCT DETAIL ===== */
+.detail-box {
+  background: white;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+.product-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
